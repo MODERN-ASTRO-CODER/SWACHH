@@ -20,7 +20,7 @@ PAGES
 - styles.css / app.js: Shared styling and front-end interactions
 
 DEMO REWARD MODEL
-Illustrative rates: ₹2/kg cardboard, ₹3/kg plastic, and ₹4/kg metal. Points convert at 100 points = ₹1. Eligible return rewards are capped at 25% of the linked order total. Voucher behavior and rates are sample values; confirm local scrap prices and funding before any real launch.
+Illustrative rates: ₹8/kg cardboard, ₹10/kg plastic, and ₹15/kg metal. Points convert at 100 points = ₹1. Eligible return rewards are capped at 25% of the linked order total. Voucher behavior and rates are sample values; confirm local scrap prices and funding before any real launch.
 
 DEMO LIMITATIONS
 This is a student front-end prototype. Orders and receipts are illustrative browser-local records. No real payment, delivery, account security, waste collection, or recycler integration exists. Use fictional demo credentials only. Receipt OCR loads Tesseract.js from a CDN and requires an internet connection; OCR cannot prove a receipt is genuine.
